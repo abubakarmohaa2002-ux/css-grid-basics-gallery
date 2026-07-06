@@ -1,0 +1,68 @@
+/*
+  🧠 Project 1 — Grid Basics Gallery
+*/
+
+/* STEP 1 — Base page styling */
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.subtitle,
+.hint {
+  color: #666;
+}
+
+/* STEP 2 — Make the gallery a grid */
+
+.gallery {
+  display: grid;
+}
+
+/* STEP 3 — Define columns */
+
+.gallery {
+  grid-template-columns: repeat(4, 1fr);
+
+  /* Try this instead:
+  grid-template-columns: repeat(2, 1fr);
+  */
+}
+
+/* STEP 4 — Define rows */
+
+.gallery {
+  grid-template-rows: repeat(2, 120px);
+}
+
+/* STEP 5 — Add spacing between tiles */
+
+.gallery {
+  gap: 12px;
+}
+
+/* STEP 6 — Style the tiles */
+
+.tile {
+  background-color: #4f46e5;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
